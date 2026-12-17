@@ -1,0 +1,76 @@
+{
+  "info": {
+    "name": "Student Management API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "1. Add Student",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8080/api/students",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id\": 101,\n  \"name\": \"Rahim Ahmed\",\n  \"email\": \"rahim@gmail.com\",\n  \"department\": \"CSE\",\n  \"semester\": \"5th\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "2. Get All Students",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/api/students",
+        "header": []
+      }
+    },
+    {
+      "name": "3. Get Student By ID",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/api/students/101",
+        "header": []
+      }
+    },
+    {
+      "name": "4. Update Student",
+      "request": {
+        "method": "PUT",
+        "url": "http://localhost:8080/api/students/101",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id\": 101,\n  \"name\": \"Rahim Ahmed\",\n  \"email\": \"rahim@gmail.com\",\n  \"department\": \"CSE\",\n  \"semester\": \"6th\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "5. Delete Student",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:8080/api/students/101",
+        "header": []
+      }
+    }
+  ]
+}
